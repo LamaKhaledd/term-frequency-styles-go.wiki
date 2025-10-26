@@ -1,6 +1,7 @@
 # 🧩 Introduction
 <img width="430" height="43" alt="fifth" src="https://github.com/user-attachments/assets/b6beb765-8e83-4eb4-845d-0ac45c6357ba" />
 <br>
+
 **Exercises in Programming Style – Go Implementations** is a project that reimagines the classic *term frequency* task through multiple **programming paradigms**, all implemented in **Go**.  
 Inspired by *Cristina Videira Lopes’ book* *Exercises in Programming Style*, this repository explores how constraints and idioms shape the way we design and reason about software.
 
