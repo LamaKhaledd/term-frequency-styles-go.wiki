@@ -1,5 +1,3 @@
-# Pipeline Style README
-
 ## 💡 Chapter Overview
 
 The **Pipeline** style is inspired by mathematical function composition and the concept of factory pipelines. The program is decomposed into independent, pure functions that take input, produce output, and are composed sequentially. There is no shared state between functions, which ensures idempotence and predictability.
