@@ -1,156 +1,66 @@
-# Introduction
+# 🧩 Introduction
 
-Welcome to the **Exercises in Programming Style** Wiki!  
-This section provides an overview and introduction to the project inspired by Cristina Videira Lopes' book *Exercises in Programming Style*.
+## Overview
 
----
+**Exercises in Programming Style – Go Implementations** is a project that reimagines the classic *term frequency* task through multiple **programming paradigms**, all implemented in **Go**.  
+Inspired by *Cristina Videira Lopes’ book* *Exercises in Programming Style*, this repository explores how constraints and idioms shape the way we design and reason about software.
 
-## 📘 Preface Summary
-
-### The Code
-
-This book serves as a **companion text** to the publicly available code hosted on GitHub:
-
-🔗 [https://github.com/crista/exercises-in-programming-style](https://github.com/crista/exercises-in-programming-style)
-
-The code and book together illustrate how a single computational task — **term frequency** — can be implemented in **dozens of distinct programming styles**. Each style emphasizes different constraints, paradigms, and expressive mechanisms in software design.
+Each implementation solves the same problem — **counting and ranking the most frequent words in a text** — but under a unique **stylistic constraint**, showcasing Go’s versatility and expressiveness across paradigms.
 
 ---
 
-### Who This Book Is For
+## 🧠 Project Purpose
 
-The collection of code and accompanying explanations are intended for:
+This project aims to:
+- Deepen understanding of **software design and architecture trade-offs**.  
+- Explore **how Go’s language features** (e.g., concurrency, interfaces, simplicity) influence programming styles.  
+- Practice **idiomatic Go** in unconventional or restricted design contexts.  
+- Reflect on **readability, performance, and maintainability** across paradigms.  
 
-- **Software developers** seeking to deepen their understanding of programming idioms and styles.
-- **Computer Science and Software Engineering students** in advanced programming courses.
-- **Instructors**, as the book includes exercises and suggested further readings suitable for teaching advanced concepts in software design.
-- **Writers and creators** interested in parallels between literary expression and programming expression.
-
-> “An advanced programmer needs not only to write correct programs that perform well, but also to choose appropriate styles for expressing those programs for a variety of purposes.”
-
-The exercises at the end of each chapter provide excellent opportunities for testing comprehension and exploring creative programming expression.
+By implementing the same logic in several styles — *monolithic*, *pipeline*, *actor-based*, *map-reduce*, and more — the project becomes a living catalog of Go-based software design experiments.
 
 ---
 
-### Motivation for These Exercises
+## 📖 Inspiration from the Book
 
-Inspired by Raymond Queneau’s *Exercises in Style* — a book that retells a single trivial story in 99 different styles — Lopes’ work explores how **the same computational task** can be expressed under varying **constraints**.
+Cristina Videira Lopes’ *Exercises in Programming Style* presents 33 implementations of the same computational task (*term frequency*) in different **programming styles**, each defined by a specific set of **constraints**.
 
-The goal is not only technical: it’s to show how the **form of code** affects how it is perceived and understood, much like the form of a story affects its interpretation.
-
-#### Queneau’s Story Example
-A simple story told in two sentences:
-> A man with a long neck and a hat argues with someone on a bus. Later, the same man is seen at a train station with a friend who advises him about a button on his coat.
-
-Queneau rewrote this story 99 times in styles such as **metaphor**, **litotes**, and **animism**.  
-Lopes translates this idea to programming — showing how **constraints shape expression**.
+Key takeaways from the book that inspired this project:
+- **Style emerges from constraints** — every design decision limits possibilities, shaping the program’s form.  
+- **Programming is an expressive act** — programs communicate not only with machines but with people who read and maintain them.  
+- **Learning multiple styles builds adaptability** — understanding different paradigms helps developers choose the right approach for each problem.  
+- The book’s “term frequency” task provides a simple, content-neutral challenge that highlights **form over function** — perfect for exploring how style affects design.
 
 ---
 
-### The Concept of Style in Programming
+## 🚀 Why Go?
 
-In Lopes’ framework, **style is born from constraints**.  
-Constraints may come from:
-
-- External environments (e.g., memory limits, APIs, legacy systems)
-- Self-imposed rules (e.g., no loops, only recursion)
-- Design paradigms (functional, object-oriented, event-driven, etc.)
-- Historical or cultural traditions in software engineering
-
-> “Constraints are the seeds of style.”
-
-By embracing different constraints, we produce programs that **achieve the same results** but **differ radically in how they do so**.
+Go was chosen for its:
+- **Clarity and simplicity**, allowing styles to shine without syntactic noise.  
+- **Strong concurrency model**, ideal for actor and map-reduce paradigms.  
+- **Static typing and safety**, reinforcing disciplined design.  
+- **Speed and portability**, enabling clean comparisons of style efficiency.
 
 ---
 
-### Educational and Creative Significance
+## 🧩 Project Highlights
 
-Programming styles are just as important as **data structures** and **algorithms**, but they focus more on **human effects** — readability, clarity, and expressiveness.
-
-Each chapter in the book presents:
-1. The **constraints** of a particular style.  
-2. A **working example** of the term frequency task.  
-3. A **detailed explanation** of how the constraints influence the structure.  
-4. Historical and design context.  
-
-The result is a creative, pedagogical, and intellectual journey through 33 different ways to solve the same problem.
+- Multiple paradigms implemented: *Monolithic, Pipeline, Things (OOP-like), Persistent Tables, Quarantine, Actors, Map-Reduce.*  
+- Supported by:
+  - **SQLC** for typed database access  
+  - **Goose** for migrations  
+  - **Unit tests** and **GitHub Actions CI/CD** for continuous validation  
+- Modular and reproducible — each style is self-contained under its own directory.
 
 ---
 
-### The Term Frequency Task
+## 🧭 What You’ll Learn
 
-At the heart of every style is a simple problem:
-
-> **Given a text file, produce a list of words and their frequencies, sorted by decreasing frequency.**
-
-Example:
-
-#### Input
-```
-White tigers live mostly in India
-Wild lions live mostly in Africa
-```
-
-#### Output
-```
-live - 2
-mostly - 2
-africa - 1
-india - 1
-lions - 1
-tigers - 1
-white - 1
-wild - 1
-```
-
-When applied to a full novel (like *Pride and Prejudice*), the program outputs the most frequent words — e.g., “mr”, “elizabeth”, “darcy”, etc.
-
-This simplicity allows the focus to remain on **how** programs are written rather than **what** they compute.
+- How Go expresses diverse **programming paradigms**.  
+- The trade-offs between **abstraction, concurrency, and simplicity**.  
+- How **code structure and constraints** shape readability and performance.  
+- How the same task can feel **radically different** depending on the design lens.
 
 ---
 
-### Additional Exercises
-
-Each chapter also proposes extending the concept to related tasks, such as:
-
-#### Word Index
-Output all words alphabetically, along with page numbers on which they occur. Ignore words that appear more than 100 times.
-
-#### Words in Context
-Display specific words in their textual context, with page numbers and surrounding words.
-
-These exercises reinforce the concept of applying stylistic constraints to different computational problems.
-
----
-
-### Why 33 Styles?
-
-Lopes chose to explore **33 distinct programming styles** as a bounded yet ambitious challenge — far fewer than Queneau’s 99, but enough to showcase the breadth of programming expression.
-
-The styles are grouped into **nine categories**:
-1. Historical
-2. Basic
-3. Function composition
-4. Objects and object interactions
-5. Reflection and metaprogramming
-6. Adversity
-7. Data-centric
-8. Concurrency
-9. Interactivity
-
----
-
-### Acknowledgments
-
-The author thanks many contributors and reviewers, including Richard Gabriel, Guy Steele, Andrew Black, and others — as well as students from UC Irvine who tested the exercises.
-
-> “These exercises in programming style are the sketches, or arpeggios, of software; they aren’t the music.”
-
----
-
-### Reference
-
-Cristina Videira Lopes, *Exercises in Programming Style*, CRC Press, 2014.  
-[Official GitHub Repository](https://github.com/crista/exercises-in-programming-style)
-
----
+<p align="right">(<a href="#top">⬆️ Back to top</a>)</p>
