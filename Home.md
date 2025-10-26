@@ -26,7 +26,6 @@ By implementing the same logic in several styles — *monolithic*, *pipeline*, *
 
 <br>
 
----
 
 ## 📖 Inspiration from the Book
 
@@ -40,7 +39,6 @@ Key takeaways from the book that inspired this project:
 
 <br>
 
----
 
 ## 🚀 Why Go?
 
@@ -52,7 +50,6 @@ Go was chosen for its:
 
 <br>
 
----
 
 ## 🧩 Project Highlights
 
@@ -65,7 +62,6 @@ Go was chosen for its:
 
 <br>
 
----
 
 ## 🧭 What You’ll Learn
 
