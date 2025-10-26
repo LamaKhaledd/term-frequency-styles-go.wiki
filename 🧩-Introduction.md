@@ -1,4 +1,3 @@
-# 🧩 Introduction
 <img width="1000" height="20" alt="test" src="https://github.com/user-attachments/assets/0587e6eb-ae40-4441-b839-3f85f5142b58" />
 <br>
 
@@ -23,6 +22,8 @@ This project aims to:
 
 By implementing the same logic in several styles — *monolithic*, *pipeline*, *actor-based*, *map-reduce*, and more — the project becomes a living catalog of Go-based software design experiments.
 
+<br>
+
 ---
 
 ## 📖 Inspiration from the Book
@@ -35,6 +36,8 @@ Key takeaways from the book that inspired this project:
 - **Learning multiple styles builds adaptability** — understanding different paradigms helps developers choose the right approach for each problem.  
 - The book’s “term frequency” task provides a simple, content-neutral challenge that highlights **form over function** — perfect for exploring how style affects design.
 
+<br>
+
 ---
 
 ## 🚀 Why Go?
@@ -44,6 +47,8 @@ Go was chosen for its:
 - **Strong concurrency model**, ideal for actor and map-reduce paradigms.  
 - **Static typing and safety**, reinforcing disciplined design.  
 - **Speed and portability**, enabling clean comparisons of style efficiency.
+
+<br>
 
 ---
 
@@ -55,6 +60,8 @@ Go was chosen for its:
   - **Goose** for migrations  
   - **Unit tests** and **GitHub Actions CI/CD** for continuous validation  
 - Modular and reproducible — each style is self-contained under its own directory.
+
+<br>
 
 ---
 
