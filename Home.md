@@ -7,7 +7,12 @@ Inspired by *Cristina Videira Lopes’ book* *Exercises in Programming Style*, t
 
 Each implementation solves the same problem — **counting and ranking the most frequent words in a text** — but under a unique **stylistic constraint**, showcasing Go’s versatility and expressiveness across paradigms.
 
----
+<br>
+<img width="1000" height="20" alt="test" src="https://github.com/user-attachments/assets/0587e6eb-ae40-4441-b839-3f85f5142b58" />
+<br>
+<br>
+
+
 
 ## 🧠 Project Purpose
 
