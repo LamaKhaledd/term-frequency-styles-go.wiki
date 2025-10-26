@@ -1,5 +1,3 @@
-# 🧩 Introduction
-
 <img width="1000" height="20" alt="test" src="https://github.com/user-attachments/assets/0587e6eb-ae40-4441-b839-3f85f5142b58" />
 <br>
 
